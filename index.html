@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aprivie — Thoughtful Games &amp; Apps</title>
+  <meta name="description" content="In the age of AI, one of humanity's most vital skills is the ability to pursue happiness. Aprivie crafts thoughtful, tactile games and apps." />
+  <style>
+    :root {
+      --bg: #f6f2ea;
+      --card: #fcfbf8;
+      --ink: #1f1a15;
+      --muted: #665b50;
+      --sun: #c96a3b;
+      --sun-soft: rgba(201, 106, 59, 0.12);
+      --redmark: #c81d25;
+      --border: rgba(31, 26, 21, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 50% -10%, rgba(235, 168, 106, 0.22), transparent 52%),
+        var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang HK", "PingFang SC", sans-serif;
+      line-height: 1.7;
+      padding: 48px 20px 72px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 44px;
+    }
+
+    .emblem {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(31, 26, 21, 0.06);
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "New York", Georgia, "Times New Roman", serif;
+      font-size: 38px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .etymology {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--muted);
+      letter-spacing: 0.03em;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 30px;
+      box-shadow: 0 12px 32px rgba(31, 26, 21, 0.05);
+      margin-bottom: 22px;
+    }
+
+    .label {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--sun);
+      margin-bottom: 12px;
+    }
+
+    .vision-en {
+      margin: 0 0 16px;
+      font-family: "New York", Georgia, serif;
+      font-size: 20px;
+      line-height: 1.65;
+      color: var(--ink);
+    }
+
+    .vision-en strong {
+      color: var(--sun);
+      font-weight: 600;
+    }
+
+    .vision-zh {
+      margin: 0;
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.85;
+    }
+
+    .product-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .product-title {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--redmark);
+      border: 1.5px solid var(--redmark);
+      padding: 2px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+    }
+
+    .product-desc {
+      margin: 0 0 18px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 10px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.9;
+    }
+
+    .btn-primary {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    .btn-ghost {
+      background: var(--sun-soft);
+      color: var(--sun);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(31, 26, 21, 0.25);
+    }
+
+    @media (max-width: 520px) {
+      .card { padding: 24px 20px; }
+      h1 { font-size: 32px; }
+      .vision-en { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="emblem" aria-hidden="true">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="16" cy="20" r="4.5" fill="#C96A3B" />
+          <path d="M6.5 26L16 5.5L25.5 26" stroke="#1F1A15" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M10.5 20H11.5M20.5 20H21.5" stroke="#1F1A15" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </div>
+      <h1>Aprivie</h1>
+      <div class="etymology">Warmth of the winter sun · Independent Games &amp; Apps</div>
+    </header>
+
+    <section class="card">
+      <div class="label">Vision</div>
+      <p class="vision-en">
+        In the age of AI, one of humanity's most vital skills is <strong>the ability to pursue happiness</strong>.
+        We build thoughtful games and apps crafted to bring warmth, clarity, and lasting happiness to everyday life.
+      </p>
+      <p class="vision-zh">
+        在 AI 時代，人類最珍貴的能力之一，是「追求幸福的能力」。我們打造有溫度、有質感的遊戲與應用，為日常生活帶來秩序、從容與長久的幸福感。
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="label">Featured Release</div>
+      <div class="product-head">
+        <h2 class="product-title">Redmark · 紅筆找碴</h2>
+        <span class="pill">iOS 17+ · Offline-First</span>
+      </div>
+      <p class="product-desc">
+        A tactile workplace document proofreading game. Spot hidden errors, circle them with a red pen, and slam the rubber stamp—100% offline, zero ads, and zero tracking.
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="/redmark/">Privacy Policy &amp; Support</a>
+        <a class="btn btn-ghost" href="mailto:aprivie.support@gmail.com">Contact Support</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>Support &amp; Inquiries: <a href="mailto:aprivie.support@gmail.com">aprivie.support@gmail.com</a></p>
+      <p>&copy; 2026 Aprivie. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
