@@ -3,261 +3,1194 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aprivie — Thoughtful Games &amp; Apps</title>
-  <meta name="description" content="In the age of AI, one of humanity's most vital skills is the ability to pursue happiness. Aprivie crafts thoughtful, tactile games and apps." />
+  <title>Aprivie — Warmth of the Winter Sun · Independent Games &amp; Apps</title>
+  <meta name="description" content="In the age of AI, one of humanity's most vital skills is the ability to pursue happiness. Aprivie is an independent studio crafting thoughtful, privacy-first games and apps." />
+  <link rel="canonical" href="https://www.aprivie.com/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="theme-color" content="#f6f2ea" />
+
+  <!-- Open Graph / Social Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.aprivie.com/" />
+  <meta property="og:title" content="Aprivie — Independent Games &amp; Apps" />
+  <meta property="og:description" content="Warmth of the winter sun. Thoughtful, privacy-first games and apps crafted for everyday clarity and lasting happiness." />
+  <meta property="og:image" content="https://www.aprivie.com/assets/hero-winter-sun.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aprivie — Independent Games &amp; Apps" />
+  <meta name="twitter:description" content="Warmth of the winter sun. Thoughtful, privacy-first games and apps crafted for everyday clarity and lasting happiness." />
+  <meta name="twitter:image" content="https://www.aprivie.com/assets/hero-winter-sun.jpg" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+TC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
   <style>
     :root {
       --bg: #f6f2ea;
-      --card: #fcfbf8;
-      --ink: #1f1a15;
-      --muted: #665b50;
-      --sun: #c96a3b;
-      --sun-soft: rgba(201, 106, 59, 0.12);
-      --redmark: #c81d25;
-      --sky: #1d5fa7;
-      --border: rgba(31, 26, 21, 0.08);
+      --bg-linen: #efe9de;
+      --surface: #fcfbf8;
+      --ink: #1c1814;
+      --ink-2: #4e453b;
+      --muted: #786d60;
+      --sun: #c46334;
+      --sun-deep: #9f4b23;
+      --sun-soft: rgba(196, 99, 52, 0.10);
+      --sky: #1e5c9a;
+      --sky-soft: rgba(30, 92, 154, 0.09);
+      --redmark: #c21f27;
+      --redmark-soft: rgba(194, 31, 39, 0.09);
+      --line: rgba(28, 24, 20, 0.10);
+      --line-strong: rgba(28, 24, 20, 0.18);
+      --shadow-sm: 0 6px 20px rgba(28, 24, 20, 0.04);
+      --shadow-md: 0 18px 48px rgba(28, 24, 20, 0.07);
+      --shadow-lg: 0 28px 72px rgba(28, 24, 20, 0.10);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --serif: "Newsreader", "Noto Serif TC", "New York", Georgia, "Songti TC", serif;
+      --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "PingFang HK", "Noto Sans TC", sans-serif;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+    }
 
     body {
       margin: 0;
       min-height: 100vh;
       background:
-        radial-gradient(circle at 50% -10%, rgba(235, 168, 106, 0.22), transparent 52%),
+        radial-gradient(ellipse 80% 42% at 50% -6%, rgba(226, 152, 92, 0.22), transparent 68%),
+        radial-gradient(circle at 86% 18%, rgba(196, 99, 52, 0.08), transparent 40%),
         var(--bg);
       color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang HK", "PingFang SC", sans-serif;
+      font-family: var(--sans);
+      font-size: 16px;
       line-height: 1.7;
-      padding: 48px 20px 72px;
       -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
     }
 
-    .wrap {
-      max-width: 720px;
+    a {
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 1120px;
       margin: 0 auto;
+      padding: 0 28px;
     }
 
-    header {
-      text-align: center;
-      margin-bottom: 44px;
+    /* Sticky Minimal Glass Navbar */
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(246, 242, 234, 0.78);
+      border-bottom: 1px solid var(--line);
     }
 
-    .emblem {
+    .nav {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow-sm);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 56px;
-      height: 56px;
-      border-radius: 16px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      box-shadow: 0 8px 24px rgba(31, 26, 21, 0.06);
-      margin-bottom: 18px;
+      flex-shrink: 0;
+      transition: transform 0.25s ease;
     }
 
-    h1 {
-      margin: 0;
-      font-family: "New York", Georgia, "Times New Roman", serif;
-      font-size: 38px;
+    .brand:hover .brand-mark {
+      transform: translateY(-1px);
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 22px;
       font-weight: 600;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.02em;
+      line-height: 1;
     }
 
-    .etymology {
-      margin-top: 6px;
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
       font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-2);
+      transition: color 0.18s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--sun);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(28, 24, 20, 0.05);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
       color: var(--muted);
-      letter-spacing: 0.03em;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
     }
 
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 32px 30px;
-      box-shadow: 0 12px 32px rgba(31, 26, 21, 0.05);
-      margin-bottom: 22px;
+    .lang-btn.active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: 0 2px 6px rgba(28, 24, 20, 0.08);
     }
 
-    .label {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 700;
+    /* Editorial Hero */
+    .hero {
+      padding: 76px 0 64px;
+    }
+
+    .hero-copy {
+      max-width: 780px;
+      margin: 0 auto 48px;
+      text-align: center;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
       letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--sun);
+      background: var(--sun-soft);
+      border: 1px solid rgba(196, 99, 52, 0.18);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+
+    .kicker-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--sun);
+    }
+
+    .hero h1 {
+      margin: 0 0 20px;
+      font-family: var(--serif);
+      font-size: clamp(36px, 5.4vw, 62px);
+      font-weight: 500;
+      line-height: 1.13;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--sun);
+    }
+
+    .hero-sub {
+      margin: 0 auto 32px;
+      max-width: 600px;
+      font-size: clamp(16px, 1.8vw, 18px);
+      color: var(--ink-2);
+      line-height: 1.75;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 600;
+      padding: 12px 22px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-1.5px);
+    }
+
+    .btn-primary {
+      background: var(--ink);
+      color: #fcfbf8;
+      box-shadow: 0 10px 24px rgba(28, 24, 20, 0.16);
+    }
+
+    .btn-primary:hover {
+      background: #2f2821;
+      box-shadow: 0 14px 30px rgba(28, 24, 20, 0.22);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--line-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--sun);
+      color: var(--sun-deep);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink-2);
+      border-color: var(--line);
+    }
+
+    .btn-ghost:hover {
+      background: var(--sun-soft);
+      border-color: rgba(196, 99, 52, 0.25);
+      color: var(--sun-deep);
+    }
+
+    /* Hero Editorial Frame */
+    .hero-stage {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-stage img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .hero-stage:hover img {
+      transform: scale(1.018);
+    }
+
+    .hero-caption-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 22px;
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .hero-caption-bar strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Section Commons */
+    section.block {
+      padding: 84px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--sun);
       margin-bottom: 12px;
     }
 
-    .vision-en {
-      margin: 0 0 16px;
-      font-family: "New York", Georgia, serif;
-      font-size: 20px;
-      line-height: 1.65;
+    .section-title {
+      margin: 0 0 12px;
+      font-family: var(--serif);
+      font-size: clamp(28px, 3.6vw, 40px);
+      font-weight: 500;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+    }
+
+    /* Philosophy / Manifesto */
+    .manifesto-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.55fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .etymology-box {
+      padding-top: 4px;
+    }
+
+    .etymology-word {
+      font-family: var(--serif);
+      font-size: 28px;
+      font-style: italic;
+      font-weight: 500;
+      color: var(--ink);
+      margin: 0 0 6px;
+    }
+
+    .etymology-note {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .manifesto-quote {
+      margin: 0 0 22px;
+      font-family: var(--serif);
+      font-size: clamp(23px, 2.7vw, 31px);
+      line-height: 1.52;
+      font-weight: 400;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .manifesto-quote strong {
+      color: var(--sun);
+      font-weight: 500;
+    }
+
+    .manifesto-companion {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.9;
+      color: var(--ink-2);
+      padding-left: 18px;
+      border-left: 2px solid rgba(196, 99, 52, 0.45);
+    }
+
+    /* Selected Works Showcase */
+    .works-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .works-sub {
+      margin: 0;
+      max-width: 420px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .works-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .work-card {
+      display: grid;
+      grid-template-columns: 1.08fr 1fr;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .work-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--line-strong);
+    }
+
+    .work-card.reversed .work-media {
+      order: 2;
+    }
+
+    .work-media {
+      position: relative;
+      overflow: hidden;
+      background: var(--bg-linen);
+      min-height: 320px;
+    }
+
+    .work-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .work-card:hover .work-media img {
+      transform: scale(1.035);
+    }
+
+    .media-badge {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(252, 251, 248, 0.90);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(28, 24, 20, 0.08);
+      color: var(--ink);
+      box-shadow: 0 4px 12px rgba(28, 24, 20, 0.08);
+    }
+
+    .media-badge .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+    }
+
+    .dot-sky { background: var(--sky); }
+    .dot-red { background: var(--redmark); }
+
+    .work-body {
+      padding: 40px 42px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .work-index {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .idx-sky { color: var(--sky); }
+    .idx-red { color: var(--redmark); }
+
+    .work-title {
+      margin: 0 0 14px;
+      font-family: var(--serif);
+      font-size: clamp(26px, 2.8vw, 34px);
+      font-weight: 500;
+      line-height: 1.2;
       color: var(--ink);
     }
 
-    .vision-en strong {
+    .work-desc {
+      margin: 0 0 24px;
+      font-size: 15.5px;
+      color: var(--ink-2);
+      line-height: 1.78;
+    }
+
+    .spec-list {
+      list-style: none;
+      margin: 0 0 28px;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+    }
+
+    .spec-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-2);
+    }
+
+    .spec-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .work-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Craft Principles */
+    .principles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 36px;
+    }
+
+    .principle-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 28px 26px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .principle-num {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 20px;
       color: var(--sun);
-      font-weight: 600;
+      margin-bottom: 12px;
     }
 
-    .vision-zh {
+    .principle-title {
+      margin: 0 0 10px;
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .principle-text {
       margin: 0;
-      font-size: 15px;
+      font-size: 14.5px;
       color: var(--muted);
-      line-height: 1.85;
+      line-height: 1.75;
     }
 
-    .product-head {
+    /* Closing Contact Band */
+    .contact-band {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 52px 44px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 12px;
+      gap: 28px;
+      box-shadow: var(--shadow-md);
     }
 
-    .product-title {
+    .contact-copy {
+      max-width: 540px;
+    }
+
+    .contact-copy h2 {
+      margin: 0 0 10px;
+      font-family: var(--serif);
+      font-size: clamp(26px, 3vw, 34px);
+      font-weight: 500;
+      line-height: 1.25;
+    }
+
+    .contact-copy p {
       margin: 0;
-      font-size: 22px;
-      font-weight: 700;
-    }
-
-    .pill {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--redmark);
-      border: 1.5px solid var(--redmark);
-      padding: 2px 10px;
-      border-radius: 999px;
-      letter-spacing: 0.04em;
-    }
-
-    .pill-sky {
-      color: var(--sky);
-      border-color: var(--sky);
-    }
-
-    .product-desc {
-      margin: 0 0 18px;
       font-size: 15px;
       color: var(--muted);
     }
 
-    .links {
+    /* Footer */
+    footer {
+      padding: 40px 0 56px;
+      border-top: 1px solid var(--line);
+      margin-top: 72px;
+    }
+
+    .footer-inner {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .btn {
-      display: inline-block;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 600;
-      padding: 10px 18px;
-      border-radius: 10px;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-1px);
-      opacity: 0.9;
-    }
-
-    .btn-primary {
-      background: var(--ink);
-      color: #fff;
-    }
-
-    .btn-ghost {
-      background: var(--sun-soft);
-      color: var(--sun);
-    }
-
-    footer {
-      text-align: center;
-      margin-top: 40px;
-      font-size: 13px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      font-size: 13.5px;
       color: var(--muted);
     }
 
-    footer a {
-      color: var(--ink);
-      text-decoration: none;
-      border-bottom: 1px solid rgba(31, 26, 21, 0.25);
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
     }
 
-    @media (max-width: 520px) {
-      .card { padding: 24px 20px; }
-      h1 { font-size: 32px; }
-      .vision-en { font-size: 18px; }
+    .footer-links a {
+      text-decoration: none;
+      color: var(--ink-2);
+      transition: color 0.18s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--sun);
+    }
+
+    /* Gentle Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      html { scroll-behavior: auto; }
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .manifesto-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .work-card,
+      .work-card.reversed {
+        grid-template-columns: 1fr;
+      }
+      .work-card.reversed .work-media {
+        order: 0;
+      }
+      .work-media {
+        min-height: 240px;
+        aspect-ratio: 4 / 3;
+      }
+      .work-body {
+        padding: 30px 26px;
+      }
+      .principles-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 18px;
+      }
+      .nav-links {
+        display: none;
+      }
+      .hero {
+        padding: 46px 0 44px;
+      }
+      section.block {
+        padding: 58px 0;
+      }
+      .contact-band {
+        padding: 32px 24px;
+      }
+      .hero-caption-bar {
+        padding: 12px 16px;
+      }
     }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <header>
-      <div class="emblem" aria-hidden="true">
-        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="16" cy="20" r="4.5" fill="#C96A3B" />
-          <path d="M6.5 26L16 5.5L25.5 26" stroke="#1F1A15" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-          <path d="M10.5 20H11.5M20.5 20H21.5" stroke="#1F1A15" stroke-width="2" stroke-linecap="round" />
-        </svg>
-      </div>
-      <h1>Aprivie</h1>
-      <div class="etymology">Warmth of the winter sun · Independent Games &amp; Apps</div>
-    </header>
+  <!-- Sticky Navigation -->
+  <header class="nav-wrap">
+    <div class="container nav">
+      <a class="brand" href="#" aria-label="Aprivie Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="20" r="4.5" fill="#C46334" />
+            <path d="M6.5 26L16 5.5L25.5 26" stroke="#1C1814" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M10.5 20H11.5M20.5 20H21.5" stroke="#1C1814" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-name">Aprivie</span>
+      </a>
 
-    <section class="card">
-      <div class="label">Vision</div>
-      <p class="vision-en">
-        In the age of AI, one of humanity's most vital skills is <strong>the ability to pursue happiness</strong>.
-        We build thoughtful games and apps crafted to bring warmth, clarity, and lasting happiness to everyday life.
-      </p>
-      <p class="vision-zh">
-        在 AI 時代，人類最珍貴的能力之一，是「追求幸福的能力」。我們打造有溫度、有質感的遊戲與應用，為日常生活帶來秩序、從容與長久的幸福感。
-      </p>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#philosophy" data-i18n="nav_philosophy">Philosophy</a></li>
+          <li><a href="#works" data-i18n="nav_works">Works</a></li>
+          <li><a href="#principles" data-i18n="nav_principles">Principles</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh">繁</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-copy reveal">
+          <div class="kicker">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            <span data-i18n="hero_kicker">Independent Studio · Warmth of the Winter Sun</span>
+          </div>
+          <h1 data-i18n="hero_title" data-i18n-html="true">
+            Crafting quiet software for the <em>pursuit of happiness.</em>
+          </h1>
+          <p class="hero-sub" data-i18n="hero_sub">
+            Aprivie is an independent software and game studio building tactile, privacy-first tools designed to bring warmth, clarity, and calm to everyday life.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works" data-i18n="cta_works">Explore Our Works</a>
+            <a class="btn btn-secondary" href="https://sky.aprivie.com/" target="_blank" rel="noopener" data-i18n="cta_qiongce">Open Qiongce ↗</a>
+          </div>
+        </div>
+
+        <figure class="hero-stage reveal" style="margin: 0;">
+          <img
+            src="/assets/hero-winter-sun.jpg"
+            alt="Warm winter sunlight streaming across a quiet pale-oak studio table with a delicate glass prism"
+            width="1600"
+            height="900"
+            fetchpriority="high"
+          />
+          <figcaption class="hero-caption-bar">
+            <span><strong>Aprivie</strong> — <span data-i18n="caption_left">Independent Games &amp; Applications</span></span>
+            <span data-i18n="caption_right">Privacy-first · Tactile Craft · Zero Noise</span>
+          </figcaption>
+        </figure>
+      </div>
     </section>
 
-    <section class="card">
-      <div class="label">Web App · Sky &amp; Cloud Observer</div>
-      <div class="product-head">
-        <h2 class="product-title">Qiongce · 穹測</h2>
-        <span class="pill pill-sky">Web / PWA · Privacy-First</span>
-      </div>
-      <p class="product-desc">
-        Snap the overhead sky to read WMO 10 cloud genera, 0–2h precipitation trend references, and twilight glow scores. Local-first optical analysis keeps original photos and exact GPS coordinates on your device—free, no download required.
-      </p>
-      <div class="links">
-        <a class="btn btn-primary" href="https://sky.aprivie.com/" target="_blank" rel="noopener">Open Qiongce ↗</a>
-        <a class="btn btn-ghost" href="https://sky.aprivie.com/privacy.html" target="_blank" rel="noopener">Privacy Policy &amp; Terms</a>
-        <a class="btn btn-ghost" href="mailto:aprivie.support@gmail.com">Contact Support</a>
+    <!-- Manifesto / Philosophy -->
+    <section id="philosophy" class="block">
+      <div class="container manifesto-grid">
+        <div class="etymology-box reveal">
+          <div class="section-eyebrow" data-i18n="phil_eyebrow">01 / Manifesto</div>
+          <p class="etymology-word">Aprivie</p>
+          <p class="etymology-note" data-i18n="phil_etymology">
+            Inspired by the warmth of the winter sun — quiet light that clarifies without overwhelming, welcoming you back to the present moment.
+          </p>
+        </div>
+
+        <div class="reveal">
+          <p class="manifesto-quote" data-i18n="phil_quote" data-i18n-html="true">
+            In the age of AI, one of humanity’s most vital skills is <strong>the ability to pursue happiness</strong>. We build thoughtful games and apps crafted to bring warmth, order, and lasting serenity to daily life.
+          </p>
+          <p class="manifesto-companion" data-i18n="phil_companion">
+            在 AI 時代，人類最珍貴的能力之一，是「追求幸福的能力」。我們打造有溫度、有質感的遊戲與應用，為日常生活帶來秩序、從容與長久的幸福感。
+          </p>
+        </div>
       </div>
     </section>
 
-    <section class="card">
-      <div class="label">Featured Release</div>
-      <div class="product-head">
-        <h2 class="product-title">Redmark · 紅筆找碴</h2>
-        <span class="pill">iOS 17+ · Offline-First</span>
-      </div>
-      <p class="product-desc">
-        A tactile workplace document proofreading game. Spot hidden errors, circle them with a red pen, and slam the rubber stamp—100% offline, zero ads, and zero tracking.
-      </p>
-      <div class="links">
-        <a class="btn btn-primary" href="/redmark/">Privacy Policy &amp; Support</a>
-        <a class="btn btn-ghost" href="mailto:aprivie.support@gmail.com">Contact Support</a>
+    <!-- Selected Works -->
+    <section id="works" class="block">
+      <div class="container">
+        <div class="works-head reveal">
+          <div>
+            <div class="section-eyebrow" data-i18n="works_eyebrow">02 / Selected Works</div>
+            <h2 class="section-title" data-i18n="works_title">Small tools, built with care.</h2>
+          </div>
+          <p class="works-sub" data-i18n="works_sub">
+            Each work is designed from first principles — fast, tactile, and respectful of your attention and privacy.
+          </p>
+        </div>
+
+        <div class="works-stack">
+          <!-- Work 1: Qiongce -->
+          <article class="work-card reveal">
+            <div class="work-media">
+              <img
+                src="/assets/qiongce-sky.jpg"
+                alt="Calm winter dusk sky with luminous cirrus and altocumulus clouds over a peaceful horizon"
+                loading="lazy"
+                width="1200"
+                height="900"
+              />
+              <span class="media-badge">
+                <span class="dot dot-sky" aria-hidden="true"></span>
+                <span data-i18n="qiongce_badge">Web / PWA · Live Now</span>
+              </span>
+            </div>
+            <div class="work-body">
+              <div class="work-index idx-sky" data-i18n="qiongce_kicker">Sky &amp; Cloud Observer</div>
+              <h3 class="work-title" data-i18n="qiongce_title">Qiongce · 穹測</h3>
+              <p class="work-desc" data-i18n="qiongce_desc">
+                Snap the sky overhead to identify WMO 10 cloud genera, read 0–2 hour precipitation trend references, and discover golden twilight glow scores. Built with local-first optical analysis so original photos and exact GPS coordinates never leave your device.
+              </p>
+              <ul class="spec-list">
+                <li>
+                  <span class="spec-dot dot-sky" aria-hidden="true"></span>
+                  <span data-i18n="qiongce_spec_1">WMO 10 cloud genera field guide &amp; optical reading</span>
+                </li>
+                <li>
+                  <span class="spec-dot dot-sky" aria-hidden="true"></span>
+                  <span data-i18n="qiongce_spec_2">0–2h short-term rain trend &amp; sunset glow index</span>
+                </li>
+                <li>
+                  <span class="spec-dot dot-sky" aria-hidden="true"></span>
+                  <span data-i18n="qiongce_spec_3">Free Web / PWA — original photos &amp; GPS stay on-device</span>
+                </li>
+              </ul>
+              <div class="work-actions">
+                <a class="btn btn-primary" href="https://sky.aprivie.com/" target="_blank" rel="noopener" data-i18n="qiongce_cta_primary">Open Qiongce ↗</a>
+                <a class="btn btn-ghost" href="https://sky.aprivie.com/privacy.html" target="_blank" rel="noopener" data-i18n="qiongce_cta_privacy">Privacy &amp; Terms</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Work 2: Redmark -->
+          <article class="work-card reversed reveal">
+            <div class="work-media">
+              <img
+                src="/assets/redmark-desk.jpg"
+                alt="Warm cotton stationery sheets on an oak desk beside a crimson fountain pen and walnut rubber stamp"
+                loading="lazy"
+                width="1200"
+                height="900"
+              />
+              <span class="media-badge">
+                <span class="dot dot-red" aria-hidden="true"></span>
+                <span data-i18n="redmark_badge">iOS 17+ · Offline-First</span>
+              </span>
+            </div>
+            <div class="work-body">
+              <div class="work-index idx-red" data-i18n="redmark_kicker">Tactile Proofreading Game</div>
+              <h3 class="work-title" data-i18n="redmark_title">Redmark · 紅筆找碴</h3>
+              <p class="work-desc" data-i18n="redmark_desc">
+                Step into the final review desk. Read crisp workplace documents, spot subtle numbers, clauses, and typos, circle them with a red pen, and slam the approval stamp — crafted as a calm, deeply satisfying tactile game with zero ads and zero tracking.
+              </p>
+              <ul class="spec-list">
+                <li>
+                  <span class="spec-dot dot-red" aria-hidden="true"></span>
+                  <span data-i18n="redmark_spec_1">Hand-crafted memos, contracts &amp; financial sheets</span>
+                </li>
+                <li>
+                  <span class="spec-dot dot-red" aria-hidden="true"></span>
+                  <span data-i18n="redmark_spec_2">Tactile red-pen markup &amp; weighted rubber stamp physics</span>
+                </li>
+                <li>
+                  <span class="spec-dot dot-red" aria-hidden="true"></span>
+                  <span data-i18n="redmark_spec_3">100% offline — zero ads, zero tracking, pure focus</span>
+                </li>
+              </ul>
+              <div class="work-actions">
+                <a class="btn btn-primary" href="/redmark/" data-i18n="redmark_cta_primary">Support &amp; Privacy Policy</a>
+                <a class="btn btn-ghost" href="mailto:aprivie.support@gmail.com" data-i18n="redmark_cta_contact">Contact Support</a>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <footer>
-      <p>Support &amp; Inquiries: <a href="mailto:aprivie.support@gmail.com">aprivie.support@gmail.com</a></p>
-      <p>&copy; 2026 Aprivie. All rights reserved.</p>
-    </footer>
+    <!-- Studio Craft Principles -->
+    <section id="principles" class="block">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-eyebrow" data-i18n="prin_eyebrow">03 / How We Build</div>
+          <h2 class="section-title" data-i18n="prin_title">Quiet craft, lasting trust.</h2>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle-card reveal">
+            <div class="principle-num">i.</div>
+            <h3 class="principle-title" data-i18n="prin_1_title">Privacy by Architecture</h3>
+            <p class="principle-text" data-i18n="prin_1_text">
+              Privacy shouldn’t be a toggle buried in settings. We design on-device first so your original sky photos, exact location, and play sessions stay yours by default.
+            </p>
+          </div>
+
+          <div class="principle-card reveal">
+            <div class="principle-num">ii.</div>
+            <h3 class="principle-title" data-i18n="prin_2_title">Tactile Restraint</h3>
+            <p class="principle-text" data-i18n="prin_2_text">
+              We favor warm paper textures, crisp typography, and meaningful motion over dark patterns and notification noise. Software should feel like a well-made desk object.
+            </p>
+          </div>
+
+          <div class="principle-card reveal">
+            <div class="principle-num">iii.</div>
+            <h3 class="principle-title" data-i18n="prin_3_title">Human-Centered Pace</h3>
+            <p class="principle-text" data-i18n="prin_3_text">
+              Whether pausing for five seconds to notice a twilight cloud or calmly proofing a final draft, our works reward attentiveness rather than endless scrolling.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Band -->
+    <section id="contact" class="block" style="padding-bottom: 0; border-top: none;">
+      <div class="container">
+        <div class="contact-band reveal">
+          <div class="contact-copy">
+            <div class="section-eyebrow" data-i18n="contact_eyebrow">04 / Correspondence</div>
+            <h2 data-i18n="contact_title">Say hello to the studio.</h2>
+            <p data-i18n="contact_desc">
+              For product feedback, press inquiries, or user support regarding Qiongce and Redmark, write to us anytime — every note is read carefully.
+            </p>
+          </div>
+          <div>
+            <a class="btn btn-primary" href="mailto:aprivie.support@gmail.com" data-i18n="contact_cta">aprivie.support@gmail.com ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026–2027 Aprivie. <span data-i18n="footer_rights">All rights reserved.</span></div>
+      <div class="footer-links">
+        <a href="https://sky.aprivie.com/" target="_blank" rel="noopener" data-i18n="footer_qiongce">Qiongce · 穹測</a>
+        <a href="https://sky.aprivie.com/privacy.html" target="_blank" rel="noopener" data-i18n="footer_qiongce_privacy">Qiongce Privacy</a>
+        <a href="/redmark/" data-i18n="footer_redmark">Redmark Support &amp; Privacy</a>
+        <a href="mailto:aprivie.support@gmail.com" data-i18n="footer_contact">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const COPY = {
+        en: {
+          nav_philosophy: "Philosophy",
+          nav_works: "Works",
+          nav_principles: "Principles",
+          nav_contact: "Contact",
+          hero_kicker: "Independent Studio · Warmth of the Winter Sun",
+          hero_title: "Crafting quiet software for the <em>pursuit of happiness.</em>",
+          hero_sub: "Aprivie is an independent software and game studio building tactile, privacy-first tools designed to bring warmth, clarity, and calm to everyday life.",
+          cta_works: "Explore Our Works",
+          cta_qiongce: "Open Qiongce ↗",
+          caption_left: "Independent Games & Applications",
+          caption_right: "Privacy-first · Tactile Craft · Zero Noise",
+          phil_eyebrow: "01 / Manifesto",
+          phil_etymology: "Inspired by the warmth of the winter sun — quiet light that clarifies without overwhelming, welcoming you back to the present moment.",
+          phil_quote: "In the age of AI, one of humanity’s most vital skills is <strong>the ability to pursue happiness</strong>. We build thoughtful games and apps crafted to bring warmth, order, and lasting serenity to daily life.",
+          phil_companion: "在 AI 時代，人類最珍貴的能力之一，是「追求幸福的能力」。我們打造有溫度、有質感的遊戲與應用，為日常生活帶來秩序、從容與長久的幸福感。",
+          works_eyebrow: "02 / Selected Works",
+          works_title: "Small tools, built with care.",
+          works_sub: "Each work is designed from first principles — fast, tactile, and respectful of your attention and privacy.",
+          qiongce_badge: "Web / PWA · Live Now",
+          qiongce_kicker: "Sky & Cloud Observer",
+          qiongce_title: "Qiongce · 穹測",
+          qiongce_desc: "Snap the sky overhead to identify WMO 10 cloud genera, read 0–2 hour precipitation trend references, and discover golden twilight glow scores. Built with local-first optical analysis so original photos and exact GPS coordinates never leave your device.",
+          qiongce_spec_1: "WMO 10 cloud genera field guide & optical reading",
+          qiongce_spec_2: "0–2h short-term rain trend & sunset glow index",
+          qiongce_spec_3: "Free Web / PWA — original photos & GPS stay on-device",
+          qiongce_cta_primary: "Open Qiongce ↗",
+          qiongce_cta_privacy: "Privacy & Terms",
+          redmark_badge: "iOS 17+ · Offline-First",
+          redmark_kicker: "Tactile Proofreading Game",
+          redmark_title: "Redmark · 紅筆找碴",
+          redmark_desc: "Step into the final review desk. Read crisp workplace documents, spot subtle numbers, clauses, and typos, circle them with a red pen, and slam the approval stamp — crafted as a calm, deeply satisfying tactile game with zero ads and zero tracking.",
+          redmark_spec_1: "Hand-crafted memos, contracts & financial sheets",
+          redmark_spec_2: "Tactile red-pen markup & weighted rubber stamp physics",
+          redmark_spec_3: "100% offline — zero ads, zero tracking, pure focus",
+          redmark_cta_primary: "Support & Privacy Policy",
+          redmark_cta_contact: "Contact Support",
+          prin_eyebrow: "03 / How We Build",
+          prin_title: "Quiet craft, lasting trust.",
+          prin_1_title: "Privacy by Architecture",
+          prin_1_text: "Privacy shouldn’t be a toggle buried in settings. We design on-device first so your original sky photos, exact location, and play sessions stay yours by default.",
+          prin_2_title: "Tactile Restraint",
+          prin_2_text: "We favor warm paper textures, crisp typography, and meaningful motion over dark patterns and notification noise. Software should feel like a well-made desk object.",
+          prin_3_title: "Human-Centered Pace",
+          prin_3_text: "Whether pausing for five seconds to notice a twilight cloud or calmly proofing a final draft, our works reward attentiveness rather than endless scrolling.",
+          contact_eyebrow: "04 / Correspondence",
+          contact_title: "Say hello to the studio.",
+          contact_desc: "For product feedback, press inquiries, or user support regarding Qiongce and Redmark, write to us anytime — every note is read carefully.",
+          contact_cta: "aprivie.support@gmail.com ↗",
+          footer_rights: "All rights reserved.",
+          footer_qiongce: "Qiongce · 穹測",
+          footer_qiongce_privacy: "Qiongce Privacy",
+          footer_redmark: "Redmark Support & Privacy",
+          footer_contact: "Support"
+        },
+        zh: {
+          nav_philosophy: "品牌理念",
+          nav_works: "精選作品",
+          nav_principles: "設計原則",
+          nav_contact: "聯絡我們",
+          hero_kicker: "獨立工作室 · 冬日暖陽的溫度",
+          hero_title: "為日常打造安靜而有溫度的<em>獨立作品。</em>",
+          hero_sub: "Aprivie 是一家獨立遊戲與應用工作室。我們以隱私優先與手感克制為起點，打造讓人重拾秩序、從容與長久幸福感的軟體。",
+          cta_works: "瀏覽精選作品",
+          cta_qiongce: "打開穹測 ↗",
+          caption_left: "獨立遊戲與應用工作室",
+          caption_right: "隱私優先 · 質感克制 · 零雜訊干擾",
+          phil_eyebrow: "01 / 品牌宣言",
+          phil_etymology: "靈感源自「冬日暖陽」——不刺眼、不喧囂，恰如其分地照亮手邊的世界，讓人回到專注而平靜的當下。",
+          phil_quote: "在 AI 時代，人類最珍貴的能力之一，是<strong>「追求幸福的能力」</strong>。我們打造有溫度、有質感的遊戲與應用，為日常生活帶來秩序、從容與長久的幸福感。",
+          phil_companion: "In the age of AI, one of humanity’s most vital skills is the ability to pursue happiness. We craft thoughtful games and apps to bring warmth, clarity, and lasting serenity to everyday life.",
+          works_eyebrow: "02 / 精選作品",
+          works_title: "少而精，細心打磨。",
+          works_sub: "每一件作品都從第一性原理出發——輕快、有手感，並從架構上尊重你的專注力與隱私。",
+          qiongce_badge: "網頁版 / PWA · 線上可用",
+          qiongce_kicker: "抬頭識雲與微氣候觀測",
+          qiongce_title: "穹測 · Qiongce",
+          qiongce_desc: "隨手拍下頭頂天空，即可辨識 WMO 國際十屬雲型、查閱 0–2 小時短臨降雨趨勢參考，並計算黃昏晚霞指數。採用本機優先光學分析，原始天空照片與精確 GPS 座標絕不離開你的裝置。",
+          qiongce_spec_1: "WMO 國際十屬雲圖鑑與光學雲相解讀",
+          qiongce_spec_2: "0–2 小時短臨降雨參考與晚霞預報評分",
+          qiongce_spec_3: "免費免下載 PWA——原圖與精確定位全程留於本機",
+          qiongce_cta_primary: "打開穹測 ↗",
+          qiongce_cta_privacy: "隱私政策與條款",
+          redmark_badge: "iOS 17+ · 完全離線",
+          redmark_kicker: "觸感系職場文件校對遊戲",
+          redmark_title: "紅筆找碴 · Redmark",
+          redmark_desc: "坐進最後一關審閱室：細讀各類職場文件、合約與報表，揪出隱蔽的數字漏洞與錯漏細節，親手用紅筆圈出錯誤再落下印章。100% 離線運行、零廣告、零追蹤，還原純粹的紙筆專注快感。",
+          redmark_spec_1: "手工編寫的職場公文、合約條款與財務清單",
+          redmark_spec_2: "真實紅筆圈劃手感與紮實的蓋章物理回饋",
+          redmark_spec_3: "100% 本機離線——零廣告、零追蹤、純粹專注",
+          redmark_cta_primary: "支援與隱私政策",
+          redmark_cta_contact: "聯絡客服支援",
+          prin_eyebrow: "03 / 打造原則",
+          prin_title: "安靜打磨，長久信賴。",
+          prin_1_title: "架構級隱私保護",
+          prin_1_text: "隱私不該只是藏在設定裡的開關。我們從系統架構落實本機優先，你的原始照片、精確座標與遊戲紀錄預設都只屬於你。",
+          prin_2_title: "有溫度的克制設計",
+          prin_2_text: "拒絕誘導成癮與無盡推播。我們偏愛溫潤紙感、清晰排版與恰到好處的動態回饋，讓軟體像桌上一件耐看的文具。",
+          prin_3_title: "以人為本的節奏",
+          prin_3_text: "無論是花五秒抬頭看一片晚霞雲彩，還是沉心校對一份關鍵文件，我們的作品獎賞專注與覺察，而非無止境的滑動。",
+          contact_eyebrow: "04 / 聯絡工作室",
+          contact_title: "歡迎隨時來信交流。",
+          contact_desc: "無論是關於穹測或紅筆找碴的使用建議、支援需求，或是媒體與合作洽詢，歡迎來信——每一封信我們都會認真閱讀。",
+          contact_cta: "aprivie.support@gmail.com ↗",
+          footer_rights: "保留所有權利。",
+          footer_qiongce: "穹測 · Qiongce",
+          footer_qiongce_privacy: "穹測隱私政策",
+          footer_redmark: "紅筆找碴支援與隱私",
+          footer_contact: "聯絡支援"
+        }
+      };
+
+      function applyLang(lang) {
+        const dict = COPY[lang] || COPY.en;
+        document.documentElement.lang = lang === "zh" ? "zh-Hant" : "en";
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (!dict[key]) return;
+          if (el.getAttribute("data-i18n-html") === "true") {
+            el.innerHTML = dict[key];
+          } else {
+            el.textContent = dict[key];
+          }
+        });
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+        });
+        try { localStorage.setItem("aprivie_lang", lang); } catch (_) {}
+      }
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang")));
+      });
+
+      let initial = "en";
+      try {
+        const saved = localStorage.getItem("aprivie_lang");
+        if (saved === "zh" || saved === "en") {
+          initial = saved;
+        } else if (navigator.language && navigator.language.toLowerCase().startsWith("zh")) {
+          initial = "zh";
+        }
+      } catch (_) {}
+      applyLang(initial);
+
+      // Gentle reveal on scroll
+      const reveals = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                io.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
+        );
+        reveals.forEach((el) => io.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add("visible"));
+      }
+    })();
+  </script>
 </body>
 </html>
